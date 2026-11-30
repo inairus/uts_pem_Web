@@ -1,0 +1,26 @@
+### 1. GET semua data
+GET http://localhost:8081/latihan/uts_Pem_Web/api.php
+
+### 2. POST tambah data baru
+POST http://localhost:8081/latihan/uts_Pem_Web/api.php
+Content-Type: application/json
+
+{
+  "judul": "Promo Bundling Kopi Susu Gula Aren",
+  "kategori": "Promo",
+  "tanggal": "30 November 2026",
+  "ringkasan": "Paket hemat kopi susu gula aren untuk pemesanan minimal 10 gelas.",
+  "konten": "Promo berlaku untuk pemesanan kedai maupun pre-order melalui cabang PT. Kopi Pilihan."
+}
+
+### 3. PUT ubah data ID 3
+PUT http://localhost:8081/latihan/uts_Pem_Web/api.php?id=3
+Content-Type: application/json
+
+{
+  "judul": "Promo Bundling Kopi Susu Gula Aren (Diperbarui)",
+  "kategori": "Promo Spesial"
+}
+
+### 4. DELETE hapus data ID 5
+DELETE http://localhost:8081/latihan/uts_Pem_Web/api.php?id=5
